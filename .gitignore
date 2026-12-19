@@ -1,0 +1,11 @@
+# File template kosong dan salinan deskripsi dataset
+contoh-dashboard.jpg
+contoh_requirements.txt
+model/contoh.joblib
+README (4).md
+
+# File sementara
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
